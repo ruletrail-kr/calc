@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>축의금 계산기 2026 | 관계·참석·식대로 얼마 낼지 바로 계산</title>
+<meta name="description" content="직장 동료, 친구, 지인 결혼식 축의금 얼마가 적당할까요? 관계, 참석 여부, 동반인, 호텔 예식, 예전에 받은 금액을 넣으면 2026년 기준 적정 축의금을 추천합니다.">
+<link rel="canonical" href="https://ruletrail.github.io/calc/wedding-gift/">
+<meta property="og:title" content="축의금 계산기 2026">
+<meta property="og:description" content="관계·참석·식대로 적정 축의금을 10초 만에">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"직장 동료 축의금은 얼마가 적당한가요?","acceptedAnswer":{"@type":"Answer","text":"2025년 인크루트 직장인 조사에서 일로 아는 동료에게는 10만 원이 60.1%, 5만 원이 30.0%였습니다. 참석하면 10만 원, 불참하면 5만 원이 무난합니다."}},
+{"@type":"Question","name":"결혼식에 안 가면 축의금은 얼마 내나요?","acceptedAnswer":{"@type":"Answer","text":"불참하면 식대가 들지 않으므로 참석할 때보다 한 단계 낮추는 경우가 많습니다. 실제 이체 자료에서는 5만 원이 가장 흔했습니다."}},
+{"@type":"Question","name":"예전에 받은 축의금보다 적게 내도 되나요?","acceptedAnswer":{"@type":"Answer","text":"상대가 예전에 낸 금액을 고려한다는 기혼자가 60.6%였습니다(2026년 가연 조사). 받은 금액 이상으로 맞추는 것이 일반적입니다."}}
+]}
+</script>
+</head>
+<body>
+<header><a class="home" href="../">← 생활 계산기 모음</a>
+<h1>축의금 계산기 2026</h1>
+<p class="lead">관계와 참석 방식을 고르면 요즘 기준으로 무난한 축의금을 추천합니다. 입력값은 저장하지 않습니다.</p>
+</header>
+<main>
+<form class="card" oninput="run()" onchange="run()" onsubmit="return false">
+  <label for="relation">신랑·신부와의 관계</label>
+  <select id="relation">
+    <option value="coworker">업무로 아는 직장 동료</option>
+    <option value="closeCoworker">친한 직장 동료</option>
+    <option value="acquaintance">지인·SNS 친구·오래 연락 안 한 친구</option>
+    <option value="friend" selected>친구</option>
+    <option value="bestFriend">가장 친한 친구</option>
+    <option value="family">가족·가까운 친척</option>
+  </select>
+  <div class="row">
+    <div><label for="attend">참석 여부</label>
+      <select id="attend"><option value="alone">혼자 참석</option><option value="withGuest">1명 동반 참석</option><option value="absent">불참 (송금만)</option></select></div>
+    <div><label for="venue">예식장</label>
+      <select id="venue"><option value="general">일반 웨딩홀</option><option value="hotel">호텔</option></select></div>
+  </div>
+  <label for="received">예전에 내가 받은 축의금 <small>(없으면 비워 두세요)</small></label>
+  <input id="received" inputmode="numeric" placeholder="예: 100,000">
+</form>
+
+<section class="card result" id="out">
+  <div class="muted">추천 축의금</div>
+  <div class="big" id="amt"></div>
+  <ul class="tips" id="why"></ul>
+</section>
+
+<section class="card cta">
+  <strong>결혼을 준비 중이신가요?</strong>
+  <p>예산, 하객 명단, 받은 축의금 장부를 한 파일로 관리하는 <b>결혼 준비 엑셀</b>을 크몽에서 판매하고 있습니다. 나중에 답례할 금액도 바로 찾을 수 있습니다.</p>
+  <a class="btn" href="https://kmong.com/gig/824793" rel="noopener" target="_blank">결혼 준비 엑셀 보러 가기 (크몽)</a>
+  <p class="muted">이 링크는 제작자 본인의 판매 상품입니다.</p>
+</section>
+
+<h2>이 계산기의 기준</h2>
+<ul class="tips">
+  <li>2025년 5월 인크루트 직장인 844명 조사: 일로 아는 동료에게 10만 원 60.1%, 5만 원 30.0%. 친한 동료에게는 10만 원 59.7%, 20만 원 14.3%, 15만 원 12.7%.</li>
+  <li>2026년 8월 가연 25~39세 1,008명 조사: 친구 결혼식 직접 참석 시 미혼 평균 13만 원, 기혼 평균 29만 원. 기혼자 60.6%가 상대가 예전에 낸 금액을 고려.</li>
+  <li>2026년 8월 한국소비자원 참가격: 서울 예식장 1인 식대 중간값 8만 원, 전국 6만 원.</li>
+  <li>NH농협은행 이체 자료(2023~2025): 경조사 송금은 5만 원이 가장 많음(2025년 42.3%).</li>
+</ul>
+<p class="muted">공직자는 청탁금지법 기준(축의금 5만 원)을 먼저 확인하세요. 가족·친척은 집안 기준이 우선입니다. 이 계산기는 관행을 정리한 참고용입니다.</p>
+</main>
+<footer>Ruletrail 생활 계산기 · <a href="../">다른 계산기</a></footer>
+<script src="calc.js"></script>
+<script>
+var $ = function (id) { return document.getElementById(id); };
+$('received').addEventListener('input', function () {
+  var v = this.value.replace(/[^0-9]/g, '');
+  this.value = v ? Number(v).toLocaleString('ko-KR') : '';
+});
+function run() {
+  var r = WeddingGift.calc({ relation: $('relation').value, attend: $('attend').value, venue: $('venue').value,
+    received: Number($('received').value.replace(/[^0-9]/g, '')) || 0 });
+  $('amt').textContent = WeddingGift.won(r.amount);
+  $('why').innerHTML = r.reasons.map(function (t) { return '<li>' + t + '</li>'; }).join('');
+}
+run();
+</script>
+</body>
+</html>
